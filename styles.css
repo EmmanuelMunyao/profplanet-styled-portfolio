@@ -1,0 +1,104 @@
+/* Reset and Box Sizing */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* CSS Variables */
+:root {
+    --color-primary: #2563eb;
+    --color-secondary: rgba(37, 99, 235, 0.8);
+    --color-accent: hsl(160, 70%, 40%);
+    --color-text: #1e293b;
+    --color-bg: #f8fafc;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --text-base: 1rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.953rem;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+}
+
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: var(--space-lg);
+}
+
+/* Navigation */
+nav {
+    background-color: var(--color-primary);
+    padding: var(--space-md);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+nav a:hover {
+    background-color: var(--color-accent);
+    border-radius: 5px;
+}
+
+/* Headings */
+h1 {
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-md);
+}
+
+h2 {
+    font-size: var(--text-lg);
+    margin-bottom: var(--space-sm);
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: var(--space-md);
+    margin-bottom: var(--space-md);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: var(--color-accent);
+}
