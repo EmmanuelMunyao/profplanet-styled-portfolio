@@ -1,4 +1,4 @@
-/* Reset and Box Sizing */
+/* Reset */
 *, *::before, *::after {
     box-sizing: border-box;
 }
@@ -11,94 +11,195 @@
 /* CSS Variables */
 :root {
     --color-primary: #2563eb;
-    --color-secondary: rgba(37, 99, 235, 0.8);
-    --color-accent: hsl(160, 70%, 40%);
+    --color-secondary: hsl(160, 60%, 45%);
     --color-text: #1e293b;
     --color-bg: #f8fafc;
+    --color-card: rgba(255, 255, 255, 0.95);
+
     --space-sm: 1rem;
     --space-md: 1.5rem;
     --space-lg: 2rem;
+
     --text-base: 1rem;
     --text-lg: 1.25rem;
-    --text-xl: 1.953rem;
+    --text-xl: 2rem;
 }
-
 /* Body */
 body {
-    font-family: Arial, sans-serif;
-    background-color: var(--color-bg);
-    color: var(--color-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: var(--text-base);
     line-height: 1.6;
     letter-spacing: 0.5px;
+    background: var(--color-bg);
+    color: var(--color-text);
 }
 
-/* Container */
-.container {
+/* Centered Container */
+main {
     max-width: 1000px;
     margin: 0 auto;
     padding: var(--space-lg);
 }
 
-/* Navigation */
-nav {
-    background-color: var(--color-primary);
-    padding: var(--space-md);
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 20px;
-}
-
-nav a {
+/* Header */
+header {
+    background: var(--color-primary);
     color: white;
-    text-decoration: none;
-    padding: 8px 12px;
-}
-
-nav a:hover {
-    background-color: var(--color-accent);
-    border-radius: 5px;
+    text-align: center;
+    padding: var(--space-lg);
 }
 
 /* Headings */
 h1 {
     font-size: var(--text-xl);
-    margin-bottom: var(--space-md);
+    margin-bottom: var(--space-sm);
 }
 
 h2 {
     font-size: var(--text-lg);
+    margin: var(--space-md) 0;
+}
+
+p {
     margin-bottom: var(--space-sm);
 }
-
-/* Cards */
-.card {
-    background: white;
-    padding: var(--space-md);
-    margin-bottom: var(--space-md);
-    border: 1px solid #ddd;
-    border-radius: 8px;
+nav {
+    margin-top: var(--space-sm);
 }
 
-/* Images */
-img {
-    max-width: 100%;
-    border-radius: 8px;
-    margin-top: 10px;
-}
-
-/* Buttons */
-.btn {
-    display: inline-block;
-    background-color: var(--color-primary);
+nav a {
     color: white;
-    padding: 10px 20px;
     text-decoration: none;
+    margin: 0 12px;
+    padding: 8px 12px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgba(255,255,255,0.2);
     border-radius: 5px;
 }
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid var(--color-primary);
+    margin: var(--space-md) 0;
+}
+section {
+    background: var(--color-card);
+    padding: var(--space-md);
+    margin-bottom: var(--space-lg);
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+/* Lists */
+ul,
+ol {
+    margin-left: 25px;
+    margin-bottom: var(--space-md);
+}
 
-.btn:hover {
-    background-color: var(--color-accent);
+li {
+    margin-bottom: 8px;
+}
+
+/* Figure */
+figure {
+    text-align: center;
+    margin: var(--space-lg) 0;
+}
+
+figcaption {
+    margin-top: 10px;
+    font-style: italic;
+    color: #555;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: var(--space-lg) 0;
+    background: white;
+}
+
+caption {
+    font-weight: bold;
+    font-size: var(--text-lg);
+    margin-bottom: 10px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: var(--color-primary);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+tr:hover {
+    background: rgba(37, 99, 235, 0.1);
+}
+
+/* Links */
+a {
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-secondary);
+}
+
+/* Buttons (if you add any later) */
+button {
+    background: var(--color-primary);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: hsl(220, 80%, 40%);
+}
+
+/* Footer */
+footer {
+    background: var(--color-text);
+    color: white;
+    text-align: center;
+    padding: var(--space-md);
+    margin-top: var(--space-lg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    header {
+        padding: var(--space-md);
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    main {
+        padding: var(--space-md);
+    }
+
+    img {
+        width: 100%;
+    }
 }
